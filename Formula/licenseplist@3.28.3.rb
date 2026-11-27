@@ -7,6 +7,8 @@ class LicenseplistAT3283 < Formula
 
   depends_on :macos
 
+  link_overwrite "bin", "etc", "share"
+
   def install
     bin.install "license-plist"
     chmod 0755, bin/"license-plist"
