@@ -9,6 +9,7 @@ class SentryCliAT382 < Formula
 
   def install
     bin.install "sentry-cli-Darwin-universal" => "sentry-cli"
+    chmod 0755, bin/"sentry-cli"
     generate_completions_from_executable(bin/"sentry-cli", "completions")
   end
 
