@@ -7,6 +7,8 @@ class SentryCliAT382 < Formula
 
   depends_on :macos
 
+  link_overwrite "bin", "etc", "share"
+
   def install
     bin.install "sentry-cli-Darwin-universal" => "sentry-cli"
     chmod 0755, bin/"sentry-cli"
